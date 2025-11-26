@@ -1,0 +1,5 @@
+<img src="images/third.jpg" alt="Description of third image">
+@media (prefers-reduced-motion: no-preference) {
+    /* animations here */
+}
+
